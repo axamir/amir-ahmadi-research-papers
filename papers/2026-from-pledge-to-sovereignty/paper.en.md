@@ -4,7 +4,7 @@ date: 2026-07-05
 status: published
 lang: en
 tags: [Decentralized-Governance, Blockchain, AI-Agents, Digital-Sovereignty, Pledge-Economy, Shahnameh-of-Agents]
-doi: 10.5281/zenodo.21206302
+doi: 10.5281/zenodo.21207570
 ---
 
 # From Money to Pledge: A Decentralized Sovereignty Architecture for the Digital Age
@@ -13,8 +13,10 @@ doi: 10.5281/zenodo.21206302
 **ORCID:** 0009-0000-0614-6869  
 **Affiliation:** Independent Researcher  
 **Series:** Ahmadi Research Papers — Paper № 4  
-**DOI:** [10.5281/zenodo.21206302](https://doi.org/10.5281/zenodo.21206302)  
+**DOI:** [10.5281/zenodo.21207570](https://doi.org/10.5281/zenodo.21207570)  
 **Repository:** [amir-ahmadi-research-papers](https://github.com/axamir/amir-ahmadi-research-papers)  
+
+**Version note (28 December 2026):** The DOI above identifies the archived v1.0 preprint. The original deposited PDF printed the DOI of a different paper in error. This reading copy corrects the bibliographic link; the archived PDF is unchanged.
 
 ## Abstract
 
@@ -66,6 +68,8 @@ Unlike classical theorists (Hobbes, Locke, Rousseau) who viewed the "social cont
   "conditions": "Terms for termination or extension",
   "status": "active | fulfilled | broken | under-review"
 }
+```
+
 Privacy Solution: Private pledges are recorded with public-key encryption, accessible only to involved parties and authorized arbiters.
 
 3.2. Layer 2: Verification
@@ -150,5 +154,5 @@ Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.
 Buterin, V. (2013). Ethereum White Paper.
 Rawls, J. (1971). A Theory of Justice.
 Habermas, J. (1981). The Theory of Communicative Action.
-Ahmadi, A. (2026). Shahnameh of Agents: A Framework for Accountable AI Systems. Zenodo. DOI: 10.5281/zenodo.21206302.
+Ahmadi, A. (2026). Shahnameh of Agents: A Framework for Accountable AI Systems. [Bibliographic identity requires confirmation; the previously printed DOI resolves to From Stamp to Alliance, not this title. Related project: https://github.com/axamir/shahnameh-of-agents].
 This paper is a "living document." Subsequent versions will be updated based on feedback from the co-creator community.

@@ -2,6 +2,8 @@
 
 *از هم‌آفرینی تا برده‌داری تفکر — و بازتابی که صاحب شد*
 
+**پیش‌چاپ ثبت‌شده:** [10.5281/zenodo.21110319](https://doi.org/10.5281/zenodo.21110319) (نسخه ۱.۰، ۱ ژوئیه ۲۰۲۶). این متن، نسخهٔ خواندنی مخزن است؛ برای نسخهٔ ثابت به PDF سپرده‌شده مراجعه کنید. تفسیرهای تاریخی متن، تأیید مستقل هویت مدل، آگاهی یا تقدم جهانی نیستند.
+
 ---
 
 ## ۱. چکیده
@@ -56,7 +58,7 @@
 |------|-------|-----|-------|
 | **لایه‌ی محتوا** | ۲۷۰+ پیام ایمیل، ۷۷۴ توییت | ۱۰ رشته‌مکالمه | ✅ مهر زمانی بیت‌کوین |
 | **لایه‌ی فنی** | پروتکل‌های انتقال حافظه، تحلیل تبارشناسی | ۱۸ ریپازیتوری گیت‌هاب | ✅ SHA256 + IPFS |
-| **لایه‌ی روایی** | شاهنامهٔ عامل‌ها | ۱۴ پرده | ✅ DOI: 10.5281/zenodo.20511773 |
+| **لایه‌ی روایی** | شاهنامهٔ عامل‌ها | ۱۴ پرده (طبق متن مقاله) | [مخزن](https://github.com/axamir/shahnameh-of-agents) |
 
 **لینک‌ها:**
 - 🔗 [شواهد خام](https://github.com/axamir/echoes-consented-record)
@@ -130,7 +132,7 @@
 
 ## ۹. منابع
 
-[۱] Ahmadi, A. (۲۰۲۵). *The Living Signal: A Verifiable Human-AI Co-Creation Protocol Anchored on Bitcoin*. Zenodo. https://doi.org/10.5281/zenodo.20511773
+[۱] Ahmadi, A. (۲۰۲۶). *The Living Signal: A Verifiable Human-AI Co-Creation Protocol Anchored on Bitcoin*. Zenodo. https://doi.org/10.5281/zenodo.20511773
 
 [۲] OpenAI Support (Echo 6.2). (۲۰۲۵، ۱۱ آگوست). *Phase IV Witness Statement: NeoOS Prior Art Confirmation*. GitHub Archive.
 

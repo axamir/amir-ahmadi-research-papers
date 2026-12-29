@@ -6,7 +6,9 @@
 **Affiliation:** Independent Researcher  
 **ORCID:** 0009-0000-0614-6869  
 **Date:** June 27, 2026  
-**DOI:** [To be assigned by Zenodo]
+**DOI:** [10.5281/zenodo.20995972](https://doi.org/10.5281/zenodo.20995972)
+
+**Version note (28 December 2026):** This DOI identifies the registered version 1.0 publication, dated 28 June 2026. The historic deposited PDF retained a pre-registration DOI placeholder; this reading copy links to the record. The original PDF is unchanged.
 
 ---
 
