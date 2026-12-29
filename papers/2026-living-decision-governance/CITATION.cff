@@ -1,20 +1,32 @@
 cff-version: 1.2.0
-title: "Living Decision Governance: A Closed-Loop Architecture for Human-AI Organizational Decision Making"
-message: "If you use this working paper or reference implementation, please cite it using this metadata."
-type: article
+title: 'Living Decision Governance: A Closed-Loop Architecture for Human-AI Organizational Decision Making — reference implementation'
+message: Please cite the working paper using the preferred citation below; the root metadata describes the reference implementation. This citation-only correction does not change rights or license notices. The earlier CFF states CC BY 4.0; the repository LICENSE states CC0 1.0 while its README states CC BY 4.0 unless otherwise specified. Consult the original notices; the scope is not resolved here. The paper is version 0.1.0; the implementation includes later draft development.
+type: software
 authors:
+- family-names: Ahmadi
+  given-names: Amir
+  orcid: https://orcid.org/0009-0000-0614-6869
+repository-code: https://github.com/axamir/amir-ahmadi-research-papers
+keywords:
+- human-AI collaboration
+- decision governance
+- AI governance
+- accountability
+- adaptive authority
+- stakeholder feedback
+- collective intelligence
+repository: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/papers/2026-living-decision-governance
+url: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/papers/2026-living-decision-governance
+preferred-citation:
+  type: article
+  title: 'Living Decision Governance: A Closed-Loop Architecture for Human-AI Organizational Decision Making'
+  authors:
   - family-names: Ahmadi
     given-names: Amir
-    orcid: "https://orcid.org/0009-0000-0614-6869"
-version: 0.1.0
-date-released: 2026-08-11
-license: CC-BY-4.0
-repository-code: "https://github.com/axamir/amir-ahmadi-research-papers"
-keywords:
-  - human-AI collaboration
-  - decision governance
-  - AI governance
-  - accountability
-  - adaptive authority
-  - stakeholder feedback
-  - collective intelligence
+    orcid: https://orcid.org/0009-0000-0614-6869
+  year: 2026
+  month: 8
+  date-released: '2026-08-11'
+  version: 0.1.0
+  url: https://github.com/axamir/amir-ahmadi-research-papers/blob/b9c272f8460d51f8c0ba42836def15f18c77fef8/papers/2026-living-decision-governance/paper.en.md
+  notes: Public working paper v0.1.0; the reference implementation has a separate development history. Consult the repository license and manuscript-specific terms. The previous citation metadata identifies CC BY 4.0; repository-level licensing notices differ. This record does not grant or withdraw permissions. The repository README also qualifies the intended text license by the repository-level license. The code is a separate reference implementation.

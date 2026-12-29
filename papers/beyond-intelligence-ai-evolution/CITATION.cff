@@ -1,28 +1,44 @@
 cff-version: 1.2.0
-title: "Beyond Intelligence: From Artificial Capability to Human-AI Co-Creation"
-message: "If you use this work, please cite it as a research artifact."
-type: article
-
+title: 'Beyond Intelligence: From Artificial Capability to Human-AI Co-Creation — bilingual research materials'
+message: The English and Persian manuscripts have different stated versions. Cite the version actually consulted; see references. No single preferred manuscript version is asserted. This citation-only correction does not change rights or license notices. The earlier CFF states CC BY 4.0; the repository LICENSE states CC0 1.0 while its README states CC BY 4.0 unless otherwise specified. Consult the original notices; the scope is not resolved here. The work-specific LICENSE.md explicitly states CC BY 4.0. No preferred manuscript version is declared because the version notices conflict.
+type: dataset
 authors:
-  - family-names: "Ahmadi"
-    given-names: "Amir"
+- family-names: Ahmadi
+  given-names: Amir
+  orcid: https://orcid.org/0009-0000-0614-6869
+abstract: 'A conceptual framework exploring the evolution of artificial intelligence beyond capability toward continuity, agency, governance, and human-AI co-creation.
 
-abstract: >
-  A conceptual framework exploring the evolution of artificial intelligence
-  beyond capability toward continuity, agency, governance, and human-AI
-  co-creation.
-
+  '
 keywords:
-  - Artificial Intelligence
-  - Human-AI Collaboration
-  - AI Governance
-  - Agentic AI
-  - Intelligence Architecture
-  - Co-Creation
-
-version: "1.0"
-date-released: "2026-08-03"
-
-license: "CC BY 4.0"
-
-repository-code: "https://github.com/axamir/amir-ahmadi-research-papers"
+- Artificial Intelligence
+- Human-AI Collaboration
+- AI Governance
+- Agentic AI
+- Intelligence Architecture
+- Co-Creation
+repository-code: https://github.com/axamir/amir-ahmadi-research-papers
+references:
+- type: article
+  title: 'Beyond Intelligence: From Artificial Capability to Human–AI Co-Creation'
+  authors:
+  - family-names: Ahmadi
+    given-names: Amir
+    orcid: https://orcid.org/0009-0000-0614-6869
+  version: '0.1'
+  languages:
+  - en
+  url: https://github.com/axamir/amir-ahmadi-research-papers/blob/1e04296b0631aaeb1630960affb9ee119fc8c616/papers/beyond-intelligence-ai-evolution/paper-en.md
+  notes: Printed heading says v0.1. The repository commit 552f6e2 describes the completed English draft as v1.0; these statements conflict. The citation uses the printed label and exact pinned document, not a claim of final version. Work-specific LICENSE.md declares CC BY 4.0; root repository notices remain inconsistent.
+  license: CC-BY-4.0
+- type: article
+  title: 'فراتر از هوش: فصل گمشده تکامل هوش مصنوعی؛ از توانمندی مصنوعی تا هم‌آفرینی انسان و ماشین'
+  authors:
+  - family-names: Ahmadi
+    given-names: Amir
+    orcid: https://orcid.org/0009-0000-0614-6869
+  version: '1.0'
+  languages:
+  - fa
+  url: https://github.com/axamir/amir-ahmadi-research-papers/blob/1e04296b0631aaeb1630960affb9ee119fc8c616/papers/beyond-intelligence-ai-evolution/paper-fa.md
+  notes: Printed heading says Persian v1.0. Earlier CFF gives the research artifact version 1.0 and release date 2026-08-03, not a verified shared bilingual version. Work-specific LICENSE.md declares CC BY 4.0; root repository notices remain inconsistent.
+  license: CC-BY-4.0

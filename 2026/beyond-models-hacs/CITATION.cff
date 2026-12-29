@@ -1,25 +1,32 @@
 cff-version: 1.2.0
-title: "Beyond Models: Toward Enduring Human–AI Collaborative Systems"
-message: "If you use this research framework, please cite this work."
-
-type: article
-
+title: 'Beyond Models: Toward Enduring Human–AI Collaborative Systems — research materials'
+message: Please cite the working paper using the preferred citation below; the root metadata describes the accompanying repository materials. This citation-only correction does not change rights or license notices. The earlier CFF states CC BY 4.0; the repository LICENSE states CC0 1.0 while its README states CC BY 4.0 unless otherwise specified. Consult the original notices; the scope is not resolved here.
+type: dataset
 authors:
-  - family-names: "Ahmadi"
-    given-names: "Amir"
-
-version: "1.0.0"
-date-released: "2026-07-23"
-
-abstract: "A research framework introducing Human–AI Collaborative Systems (HACS) as a way to study long-term collaboration between human expertise and artificial intelligence capability through context continuity, governance, and feedback."
-
+- family-names: Ahmadi
+  given-names: Amir
+  orcid: https://orcid.org/0009-0000-0614-6869
+abstract: A research framework introducing Human–AI Collaborative Systems (HACS) as a way to study long-term collaboration between human expertise and artificial intelligence capability through context continuity, governance, and feedback.
 keywords:
-  - Human-AI Collaboration
-  - Collaborative Intelligence
-  - Human-Centered AI
-  - AI Governance
-  - Responsible AI
-  - Socio-Technical Systems
-  - Context Continuity
-
-license: "CC BY 4.0"
+- Human-AI Collaboration
+- Collaborative Intelligence
+- Human-Centered AI
+- AI Governance
+- Responsible AI
+- Socio-Technical Systems
+- Context Continuity
+repository: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/2026/beyond-models-hacs
+url: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/2026/beyond-models-hacs
+preferred-citation:
+  type: article
+  title: 'Beyond Models: Toward Enduring Human–AI Collaborative Systems'
+  authors:
+  - family-names: Ahmadi
+    given-names: Amir
+    orcid: https://orcid.org/0009-0000-0614-6869
+  year: 2026
+  month: 7
+  date-released: '2026-07-23'
+  version: 1.0.0
+  url: https://github.com/axamir/amir-ahmadi-research-papers/blob/4227c870f1925ad3687c863fd5971ece3adef62a/2026/beyond-models-hacs/paper.en.md
+  notes: The previous citation metadata identifies CC BY 4.0; repository-level licensing notices differ. This record does not grant or withdraw permissions.
