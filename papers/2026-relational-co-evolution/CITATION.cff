@@ -1,21 +1,35 @@
 cff-version: 1.2.0
-title: "From Green Personalisation to Relational Co-Evolution: Designing Human-AI Systems That Grow in Capability and Commitment"
-message: "If you use or discuss this public working paper, please cite this version."
-type: article
+title: 'From Green Personalisation to Relational Co-Evolution: Designing Human-AI Systems That Grow in Capability and Commitment — research materials'
+message: Please cite the working paper using the preferred citation below; the root metadata describes the accompanying repository materials. The preferred citation records the manuscript-specific license; consult the source license notices for other materials.
+type: dataset
 authors:
-  - family-names: "Ahmadi"
-    given-names: "Amir"
-    orcid: "https://orcid.org/0009-0000-0614-6869"
-version: "0.2.0"
-date-released: "2026-07-24"
-abstract: "A conceptual position paper proposing Relational Co-Evolution through Continuity as an extension of Green Personalisation, with the human-AI relationship treated as a unit of design and evaluation."
+- family-names: Ahmadi
+  given-names: Amir
+  orcid: https://orcid.org/0009-0000-0614-6869
+version: 0.2.0
+date-released: '2026-07-24'
+abstract: A conceptual position paper proposing Relational Co-Evolution through Continuity as an extension of Green Personalisation, with the human-AI relationship treated as a unit of design and evaluation.
 keywords:
-  - Green Personalisation
-  - Relational Co-Evolution
-  - Human-AI Co-Creation
-  - Continuity
-  - Moral Agency
-  - Responsible AI
-  - Provenance
-license: "CC-BY-4.0"
-repository-code: "https://github.com/axamir/amir-ahmadi-research-papers"
+- Green Personalisation
+- Relational Co-Evolution
+- Human-AI Co-Creation
+- Continuity
+- Moral Agency
+- Responsible AI
+- Provenance
+repository-code: https://github.com/axamir/amir-ahmadi-research-papers
+repository: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/papers/2026-relational-co-evolution
+url: https://github.com/axamir/amir-ahmadi-research-papers/tree/main/papers/2026-relational-co-evolution
+preferred-citation:
+  type: article
+  title: 'From Green Personalisation to Relational Co-Evolution: Designing Human-AI Systems That Grow in Capability and Commitment'
+  authors:
+  - family-names: Ahmadi
+    given-names: Amir
+    orcid: https://orcid.org/0009-0000-0614-6869
+  year: 2026
+  month: 7
+  date-released: '2026-07-24'
+  version: 0.2.0
+  url: https://github.com/axamir/amir-ahmadi-research-papers/blob/5c305d7054f14152fce4e37ff314c4e4432f6cce/papers/2026-relational-co-evolution/paper.en.md
+  license: CC-BY-4.0
